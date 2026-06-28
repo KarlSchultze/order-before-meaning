@@ -30,6 +30,7 @@ These are **seed drafts**, not final books. They are meant to preserve the teach
 - `Book_10_Proof_as_Careful_Seeing.md`
 - `Book_10_Proof_as_Careful_Seeing_EXPANDED.md`
 - `Book_11_Models_and_Worlds.md`
+- `Book_11_Models_and_Worlds_EXPANDED.md`
 - `Book_12_Meaning_After_Order.md`
 
 ## Important
@@ -54,7 +55,9 @@ Book One and Book Two remain the foundation. The new books should be treated as 
 
 `Book_10_Proof_as_Careful_Seeing_EXPANDED.md` is now the current recommended continuation after expanded Book 9.5.
 
-The next recommended expansion target is `Book_11_Models_and_Worlds.md`.
+`Book_11_Models_and_Worlds_EXPANDED.md` is now the current recommended continuation after expanded Book Ten.
+
+The next recommended expansion target is `Book_12_Meaning_After_Order.md`.
 
 The most likely future work is expansion, not replacement:
 

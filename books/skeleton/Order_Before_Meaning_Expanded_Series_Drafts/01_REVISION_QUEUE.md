@@ -301,7 +301,7 @@ Next pass should add more worked proof examples and reader exercises, especially
 
 ### Book 11: Models and Worlds
 
-This is now the next recommended expansion target.
+Expanded first-pass draft completed in `Book_11_Models_and_Worlds_EXPANDED.md`.
 
 Book 11 should build directly from Book 10's closing distinction: proof tells us what follows inside a structure, while modeling asks whether the structure responsibly represents the world.
 
@@ -316,6 +316,39 @@ Expand around:
 - approximation inside models,
 - responsible use of abstraction,
 - transition into Book 12's return to meaning.
+
+Current status:
+
+- model as selected structure introduced,
+- purpose before judgment introduced,
+- assumptions as the doorway between structure and world introduced,
+- preservation and omission introduced,
+- useful simplification introduced,
+- prediction and explanation distinguished,
+- model failure modes introduced,
+- approximation and uncertainty inside models introduced,
+- sensitivity introduced,
+- responsibility for people affected by models introduced,
+- transition into meaning established.
+
+Next pass should add more concrete worked model examples and reader exercises, especially around assumptions, omitted variables, uncertainty, and model failure.
+
+### Book 12: Meaning After Order
+
+This is now the next recommended expansion target.
+
+Book 12 should gather the whole series and return to the guiding sentence: meaning emerges after order, action, relation, structure, approximation, proof, and model have become visible.
+
+Expand around:
+
+- returning to noticing,
+- order before terminology,
+- meaning as earned through structure,
+- why formal language now helps,
+- how the books connect as one path,
+- what the reader can now do,
+- responsible abstraction,
+- ending with invitation rather than summary alone.
 
 ## Likely Insert Books
 
@@ -367,6 +400,6 @@ Use if Book 9 becomes central.
 
 Do not expand all books evenly.
 
-Books 3 through 10 now feel like real continuations of the sequence. Next, expand Book 11 enough to carry the reader from proof inside a structure into responsible modeling of the world.
+Books 3 through 11 now feel like real continuations of the sequence. Next, expand Book 12 enough to gather the whole path and show how meaning emerges after order has been patiently seen.
 
 The series should grow like a path being walked, not like an encyclopedia being filled.
