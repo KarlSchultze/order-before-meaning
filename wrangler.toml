@@ -1,0 +1,8 @@
+name = "order-before-meaning-reader-portal"
+compatibility_date = "2026-06-28"
+pages_build_output_dir = "docs"
+
+[[d1_databases]]
+binding = "OBM_FEEDBACK_DB"
+database_name = "obm_feedback"
+database_id = "replace-with-cloudflare-d1-database-id"

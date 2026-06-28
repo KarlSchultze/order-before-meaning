@@ -34,11 +34,17 @@ materials, and generated PDFs for Book 1.
 
 ## Reader portal
 
-The repository includes a static GitHub Pages reader portal in `docs/`.
+The repository includes a reader portal in `docs/`.
 
-The portal gathers current drafts, links to the Reader Edition and Math Edition scaffolds, and includes a no-account feedback form that generates a downloadable Markdown feedback file in the reader's browser.
+The portal gathers current drafts, links to the Reader Edition and Math Edition scaffolds, and includes a no-account feedback form.
 
-GitHub Pages deployment is configured by `.github/workflows/pages.yml`.
+The current deployment target is Cloudflare Pages with a Cloudflare D1 database for reader feedback. Setup notes live in:
+
+```text
+docs/CLOUDFLARE_DEPLOYMENT.md
+```
+
+The older GitHub Pages workflow remains in `.github/workflows/pages.yml`, but Cloudflare is preferred while the repository stays private and feedback responses remain project-owned.
 
 The M1 reviewer copy includes:
 

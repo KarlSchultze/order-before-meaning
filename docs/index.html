@@ -17,6 +17,10 @@
       --soft: #e6f4f1;
       --warn: #8a5a00;
       --warn-soft: #fff4d6;
+      --success: #166534;
+      --success-soft: #ecfdf3;
+      --error: #991b1b;
+      --error-soft: #fef2f2;
       --radius: 8px;
     }
 
@@ -116,13 +120,39 @@
       margin: 20px 0 0;
     }
 
+    .notice,
+    .status {
+      border-radius: var(--radius);
+      padding: 16px;
+      font-size: 14px;
+    }
+
     .notice {
       border: 1px solid #f2cc7a;
       background: var(--warn-soft);
       color: #4d3400;
-      border-radius: var(--radius);
-      padding: 16px;
-      font-size: 14px;
+    }
+
+    .status {
+      display: none;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .status.show {
+      display: block;
+    }
+
+    .status.success {
+      color: var(--success);
+      border-color: #bbf7d0;
+      background: var(--success-soft);
+    }
+
+    .status.error {
+      color: var(--error);
+      border-color: #fecaca;
+      background: var(--error-soft);
     }
 
     .actions {
@@ -145,6 +175,7 @@
       cursor: pointer;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
       min-height: 42px;
     }
@@ -153,6 +184,11 @@
       background: #fff;
       color: var(--accent-dark);
       border-color: var(--line);
+    }
+
+    .button:disabled {
+      cursor: wait;
+      opacity: 0.72;
     }
 
     .section {
@@ -269,20 +305,31 @@
     }
 
     .output textarea {
-      min-height: 280px;
+      min-height: 240px;
       font-family: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
       font-size: 13px;
       white-space: pre;
     }
 
-    .steps {
-      margin: 0;
-      padding-left: 20px;
+    .privacy-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
       color: var(--muted);
     }
 
-    .steps li {
-      margin: 8px 0;
+    .privacy-row input {
+      width: auto;
+      margin-top: 4px;
+    }
+
+    .screen-reader-field {
+      position: absolute;
+      left: -10000px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
     }
 
     footer {
@@ -369,33 +416,34 @@
     <section class="section" id="feedback">
       <h2>Reader Feedback</h2>
       <p>
-        Fill this out after reading. The form creates a feedback file in your browser. Download it or copy the text and send it back to Karl.
+        Fill this out after reading. Once the Cloudflare database is connected, responses submit directly to the project account.
+        The download and copy options remain available as a backup.
       </p>
       <div class="two-col">
         <div>
           <div class="notice">
-            <strong>No account needed.</strong> This static page does not upload your response automatically.
-            That keeps the portal free and avoids requiring readers to create a GitHub account.
+            <strong>No reader account needed.</strong> Responses are sent to the project database controlled by the site owner.
+            If submission is temporarily unavailable, download or copy the generated feedback and send it through the original invitation channel.
           </div>
-          <ol class="steps">
-            <li>Choose the book or draft you read.</li>
-            <li>Answer what you can. Short, specific comments are welcome.</li>
-            <li>Download the generated feedback file or copy the text.</li>
-            <li>Send the file or pasted text back by email or whatever channel invited you here.</li>
-          </ol>
           <div class="output">
+            <div class="status" id="submitStatus" role="status" aria-live="polite"></div>
             <label>
-              Generated feedback file
+              Backup feedback file
               <textarea id="feedbackOutput" readonly></textarea>
             </label>
             <div class="actions">
-              <button class="button" id="downloadFeedback" type="button">Download feedback file</button>
+              <button class="button secondary" id="downloadFeedback" type="button">Download backup</button>
               <button class="button secondary" id="copyFeedback" type="button">Copy text</button>
             </div>
           </div>
         </div>
 
         <form id="feedbackForm">
+          <label class="screen-reader-field">
+            Leave this field empty
+            <input name="website" tabindex="-1" autocomplete="off">
+          </label>
+
           <div class="form-grid">
             <label>
               Your name
@@ -410,7 +458,7 @@
           <div class="form-grid">
             <label>
               Book or draft read
-              <select name="bookRead" id="bookSelect"></select>
+              <select name="bookRead" id="bookSelect" required></select>
             </label>
             <label>
               How much did you read?
@@ -466,9 +514,21 @@
           </label>
 
           <label>
+            Tone notes
+            <textarea name="toneNotes" placeholder="Optional: calm, rushed, too simple, too dense, inviting, etc."></textarea>
+          </label>
+
+          <label>
             Any other notes?
             <textarea name="otherNotes"></textarea>
           </label>
+
+          <label class="privacy-row">
+            <input name="quotePermission" type="checkbox" value="yes">
+            <span>Karl may quote my feedback anonymously in project notes or revision planning.</span>
+          </label>
+
+          <button class="button" id="submitFeedback" type="submit">Submit feedback</button>
         </form>
       </div>
     </section>
@@ -659,7 +719,9 @@
 
     function formData() {
       const form = document.getElementById("feedbackForm");
-      return Object.fromEntries(new FormData(form).entries());
+      const data = Object.fromEntries(new FormData(form).entries());
+      data.quotePermission = data.quotePermission === "yes";
+      return data;
     }
 
     function feedbackMarkdown() {
@@ -673,6 +735,7 @@ Submitted: ${timestamp}
 
 - Name: ${data.readerName || "Not provided"}
 - Email: ${data.readerEmail || "Not provided"}
+- Anonymous quote permission: ${data.quotePermission ? "Yes" : "No"}
 
 ## Draft
 
@@ -697,6 +760,10 @@ ${data.needsMore || "No response."}
 
 ${data.sequence || "No response."}
 
+## Tone notes
+
+${data.toneNotes || "No response."}
+
 ## Other notes
 
 ${data.otherNotes || "No response."}
@@ -705,6 +772,12 @@ ${data.otherNotes || "No response."}
 
     function updateOutput() {
       document.getElementById("feedbackOutput").value = feedbackMarkdown();
+    }
+
+    function setStatus(type, message) {
+      const status = document.getElementById("submitStatus");
+      status.className = `status show ${type}`;
+      status.textContent = message;
     }
 
     function downloadFeedback() {
@@ -726,8 +799,44 @@ ${data.otherNotes || "No response."}
       output.select();
       try {
         await navigator.clipboard.writeText(output.value);
+        setStatus("success", "Feedback text copied.");
       } catch (error) {
         document.execCommand("copy");
+        setStatus("success", "Feedback text copied.");
+      }
+    }
+
+    async function submitFeedback(event) {
+      event.preventDefault();
+      updateOutput();
+
+      const button = document.getElementById("submitFeedback");
+      button.disabled = true;
+      button.textContent = "Submitting...";
+
+      try {
+        const response = await fetch("/api/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            ...formData(),
+            markdownBackup: feedbackMarkdown()
+          })
+        });
+
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || !result.ok) {
+          throw new Error(result.error || "Submission failed.");
+        }
+
+        setStatus("success", "Feedback submitted. Thank you.");
+        document.getElementById("feedbackForm").reset();
+        updateOutput();
+      } catch (error) {
+        setStatus("error", "The site could not submit this yet. Download or copy the backup feedback for now.");
+      } finally {
+        button.disabled = false;
+        button.textContent = "Submit feedback";
       }
     }
 
@@ -736,6 +845,7 @@ ${data.otherNotes || "No response."}
     updateOutput();
 
     document.getElementById("feedbackForm").addEventListener("input", updateOutput);
+    document.getElementById("feedbackForm").addEventListener("submit", submitFeedback);
     document.getElementById("downloadFeedback").addEventListener("click", downloadFeedback);
     document.getElementById("copyFeedback").addEventListener("click", copyFeedback);
   </script>
