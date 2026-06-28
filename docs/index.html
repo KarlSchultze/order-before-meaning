@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Before Meaning Reader Circle</title>
+  <meta name="description" content="Current reader drafts, math edition scaffolds, and feedback form for Order Before Meaning.">
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #52616b;
+      --line: #d9e2ec;
+      --paper: #fbfcfe;
+      --panel: #ffffff;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --soft: #e6f4f1;
+      --warn: #8a5a00;
+      --warn-soft: #fff4d6;
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+    }
+
+    a {
+      color: var(--accent-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--line);
+      background: rgba(251, 252, 254, 0.94);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 220px;
+    }
+
+    .brand strong {
+      font-size: 15px;
+      line-height: 1.1;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      font-size: 14px;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 34px 20px 60px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.6fr);
+      gap: 28px;
+      align-items: end;
+      padding: 28px 0 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 68px);
+      line-height: 1;
+      letter-spacing: 0;
+      max-width: 820px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 18px;
+      margin: 20px 0 0;
+    }
+
+    .notice {
+      border: 1px solid #f2cc7a;
+      background: var(--warn-soft);
+      color: #4d3400;
+      border-radius: var(--radius);
+      padding: 16px;
+      font-size: 14px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .button {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font: inherit;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 42px;
+    }
+
+    .button.secondary {
+      background: #fff;
+      color: var(--accent-dark);
+      border-color: var(--line);
+    }
+
+    .section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section h2 {
+      font-size: 28px;
+      margin: 0 0 8px;
+      letter-spacing: 0;
+    }
+
+    .section > p {
+      color: var(--muted);
+      max-width: 760px;
+      margin: 0 0 22px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .item {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+      min-height: 150px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .item h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      line-height: 1.25;
+    }
+
+    .item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .item .meta {
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .linkrow {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    form {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 10px 11px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .output {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .output textarea {
+      min-height: 280px;
+      font-family: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 13px;
+      white-space: pre;
+    }
+
+    .steps {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    .steps li {
+      margin: 8px 0;
+    }
+
+    footer {
+      padding: 28px 0 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 840px) {
+      .hero,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .navlinks {
+        justify-content: flex-start;
+      }
+
+      .grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Primary navigation">
+      <div class="brand">
+        <strong>Order Before Meaning</strong>
+        <span>Reader Circle portal</span>
+      </div>
+      <div class="navlinks">
+        <a href="#start">Start</a>
+        <a href="#drafts">Drafts</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div>
+        <h1>Current drafts for careful readers.</h1>
+        <p>
+          This portal gathers the current public-facing drafts, scaffold documents, and feedback form
+          for the Order Before Meaning project. Read what is ready, then send back what you noticed.
+        </p>
+        <div class="actions">
+          <a class="button" href="drafts/Order_Before_Meaning_Book1_ReaderCircle_v1.pdf">Open Book 1 PDF</a>
+          <a class="button secondary" href="#feedback">Give feedback</a>
+        </div>
+      </div>
+      <aside class="notice">
+        <strong>Current stage:</strong> reader-circle and scaffold review. These drafts are not final publication copies.
+        The most useful feedback is concrete: where you slowed down, where the sequence felt clear, and where an example was needed.
+      </aside>
+    </section>
+
+    <section class="section" id="drafts">
+      <h2>Current Drafts</h2>
+      <p>
+        Start with Book 1 if you are new. The expanded scaffold and Math Edition files are available for readers who want to inspect the larger series path.
+      </p>
+      <div class="grid" id="draftGrid"></div>
+    </section>
+
+    <section class="section" id="feedback">
+      <h2>Reader Feedback</h2>
+      <p>
+        Fill this out after reading. The form creates a feedback file in your browser. Download it or copy the text and send it back to Karl.
+      </p>
+      <div class="two-col">
+        <div>
+          <div class="notice">
+            <strong>No account needed.</strong> This static page does not upload your response automatically.
+            That keeps the portal free and avoids requiring readers to create a GitHub account.
+          </div>
+          <ol class="steps">
+            <li>Choose the book or draft you read.</li>
+            <li>Answer what you can. Short, specific comments are welcome.</li>
+            <li>Download the generated feedback file or copy the text.</li>
+            <li>Send the file or pasted text back by email or whatever channel invited you here.</li>
+          </ol>
+          <div class="output">
+            <label>
+              Generated feedback file
+              <textarea id="feedbackOutput" readonly></textarea>
+            </label>
+            <div class="actions">
+              <button class="button" id="downloadFeedback" type="button">Download feedback file</button>
+              <button class="button secondary" id="copyFeedback" type="button">Copy text</button>
+            </div>
+          </div>
+        </div>
+
+        <form id="feedbackForm">
+          <div class="form-grid">
+            <label>
+              Your name
+              <input name="readerName" autocomplete="name" placeholder="Optional">
+            </label>
+            <label>
+              Email
+              <input name="readerEmail" type="email" autocomplete="email" placeholder="Optional">
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Book or draft read
+              <select name="bookRead" id="bookSelect"></select>
+            </label>
+            <label>
+              How much did you read?
+              <select name="amountRead">
+                <option>All of it</option>
+                <option>Most of it</option>
+                <option>About half</option>
+                <option>A few chapters</option>
+                <option>Skimmed / sampled</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Clarity
+              <select name="clarity">
+                <option>Very clear</option>
+                <option>Mostly clear</option>
+                <option>Mixed</option>
+                <option>Often unclear</option>
+              </select>
+            </label>
+            <label>
+              Pace
+              <select name="pace">
+                <option>About right</option>
+                <option>Too fast</option>
+                <option>Too slow</option>
+                <option>Uneven</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Where did you slow down, pause, or feel confused?
+            <textarea name="confusion" placeholder="Chapter, section, sentence, or general moment."></textarea>
+          </label>
+
+          <label>
+            What felt especially clear or worth keeping?
+            <textarea name="clearKeepers"></textarea>
+          </label>
+
+          <label>
+            Where did you want another example, image, exercise, or explanation?
+            <textarea name="needsMore"></textarea>
+          </label>
+
+          <label>
+            Did the order of ideas feel natural?
+            <textarea name="sequence"></textarea>
+          </label>
+
+          <label>
+            Any other notes?
+            <textarea name="otherNotes"></textarea>
+          </label>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About This Stage</h2>
+      <p>
+        Order Before Meaning is an educational mathematics project that rebuilds intuition before formal terminology.
+        The project currently includes a Book 1 reader-circle PDF, expanded Reader Edition scaffolds through Book 12,
+        and a first-pass Math Edition series scaffold.
+      </p>
+      <div class="grid">
+        <div class="item">
+          <div>
+            <div class="meta">Reader Edition</div>
+            <h3>Begin with noticing</h3>
+            <p>Calm, concrete drafts intended for general readers and early feedback.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div>
+            <div class="meta">Math Edition</div>
+            <h3>Formalize the path</h3>
+            <p>Definitions, examples, proof targets, and exercises built from the Reader Edition scaffold.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div>
+            <div class="meta">Feedback</div>
+            <h3>Send what you notice</h3>
+            <p>The best reader notes identify where the path opens, where it jumps, and where it needs one more rung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Order Before Meaning by Karl Schultze. Draft review portal generated from the current repository state.</p>
+    </footer>
+  </main>
+
+  <script>
+    const repoBase = "https://github.com/KarlSchultze/order-before-meaning/blob/main/";
+
+    const drafts = [
+      {
+        group: "Reader Circle",
+        title: "Book 1 Reader Circle PDF",
+        description: "Current English reader-circle PDF for Book 1.",
+        href: "drafts/Order_Before_Meaning_Book1_ReaderCircle_v1.pdf",
+        feedbackLabel: "Book 1 - Reader Circle PDF"
+      },
+      {
+        group: "Reader Draft",
+        title: "Book 1 Current Manuscript",
+        description: "Markdown source for the current Book 1 reader manuscript.",
+        href: repoBase + "books/book1/reader/current/master.md",
+        feedbackLabel: "Book 1 - Current reader manuscript"
+      },
+      {
+        group: "Reader Draft",
+        title: "Book 1 Vietnamese Draft",
+        description: "Vietnamese reader draft source.",
+        href: repoBase + "books/book1/reader/vietnamese/drafts/v0.1/master.md",
+        feedbackLabel: "Book 1 - Vietnamese draft"
+      },
+      {
+        group: "Reader Circle",
+        title: "Book 2 Reader Circle Draft",
+        description: "Book 2 reader-circle manuscript draft from the skeleton package.",
+        href: repoBase + "books/skeleton/Order_Before_Meaning_Book2_Reader_Circle/02_BOOK_MANUSCRIPT/Order_Before_Meaning_Book2_Readers_Edition_Draft.md",
+        feedbackLabel: "Book 2 - Reader Circle draft"
+      },
+      {
+        group: "Series Scaffold",
+        title: "Expanded Reader Edition Scaffold",
+        description: "Series map, revision queue, and expanded Book 3 through Book 12 drafts.",
+        href: repoBase + "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/README_FIRST.md",
+        feedbackLabel: "Expanded Reader Edition scaffold"
+      },
+      {
+        group: "Math Edition",
+        title: "Math Edition Scaffold",
+        description: "First-pass Math Edition map, conventions, development queue, and book designs.",
+        href: repoBase + "books/math_edition/Order_Before_Meaning_Math_Edition/README_FIRST.md",
+        feedbackLabel: "Math Edition scaffold"
+      }
+    ];
+
+    const expandedBooks = [
+      ["Book 3 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_03_Relations_Before_Objects_EXPANDED.md"],
+      ["Book 4 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_04_Spaces_We_Can_Move_In_EXPANDED.md"],
+      ["Book 5 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_05_Measures_of_Change_EXPANDED.md"],
+      ["Book 6 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_06_Patterns_That_Repeat_EXPANDED.md"],
+      ["Book 7 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_07_Many_Views_of_the_Same_Thing_EXPANDED.md"],
+      ["Book 8 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_08_Structure_That_Survives_EXPANDED.md"],
+      ["Book 9 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_09_Approximation_and_Error_EXPANDED.md"],
+      ["Book 9.5 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_09_5_Limits_Before_Calculus_EXPANDED.md"],
+      ["Book 10 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_10_Proof_as_Careful_Seeing_EXPANDED.md"],
+      ["Book 11 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_11_Models_and_Worlds_EXPANDED.md"],
+      ["Book 12 Expanded", "books/skeleton/Order_Before_Meaning_Expanded_Series_Drafts/Book_12_Meaning_After_Order_EXPANDED.md"]
+    ];
+
+    const mathBooks = [
+      ["Book 0 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_00_Before_Order_MATH.md"],
+      ["Book 1 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_01_Order_Before_Meaning_MATH.md"],
+      ["Book 1.5 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_01_5_Names_After_Noticing_MATH.md"],
+      ["Book 2 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_02_Rules_That_Move_MATH.md"],
+      ["Book 2.5 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_02_5_Undoing_and_Returning_MATH.md"],
+      ["Book 3 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_03_Relations_Before_Objects_MATH.md"],
+      ["Book 4 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_04_Spaces_We_Can_Move_In_MATH.md"],
+      ["Book 4.5 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_04_5_Distance_and_Closeness_MATH.md"],
+      ["Book 5 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_05_Measures_of_Change_MATH.md"],
+      ["Book 6 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_06_Patterns_That_Repeat_MATH.md"],
+      ["Book 7 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_07_Many_Views_of_the_Same_Thing_MATH.md"],
+      ["Book 8 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_08_Structure_That_Survives_MATH.md"],
+      ["Book 9 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_09_Approximation_and_Error_MATH.md"],
+      ["Book 9.5 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_09_5_Limits_Before_Calculus_MATH.md"],
+      ["Book 10 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_10_Proof_as_Careful_Seeing_MATH.md"],
+      ["Book 11 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_11_Models_and_Worlds_MATH.md"],
+      ["Book 12 Math", "books/math_edition/Order_Before_Meaning_Math_Edition/Book_12_Meaning_After_Order_MATH.md"]
+    ];
+
+    const allFeedbackChoices = [
+      ...drafts.map((draft) => draft.feedbackLabel),
+      ...expandedBooks.map(([label]) => label),
+      ...mathBooks.map(([label]) => label),
+      "Other / multiple drafts"
+    ];
+
+    function linkList(items) {
+      return items.map(([label, path]) => `<a href="${repoBase + path}">${label}</a>`).join("");
+    }
+
+    function renderDrafts() {
+      const grid = document.getElementById("draftGrid");
+      grid.innerHTML = "";
+      drafts.forEach((draft) => {
+        const item = document.createElement("article");
+        item.className = "item";
+        item.innerHTML = `
+          <div>
+            <div class="meta">${draft.group}</div>
+            <h3>${draft.title}</h3>
+            <p>${draft.description}</p>
+          </div>
+          <div class="linkrow"><a href="${draft.href}">Open draft</a></div>
+        `;
+        grid.appendChild(item);
+      });
+
+      const readerList = document.createElement("article");
+      readerList.className = "item";
+      readerList.innerHTML = `
+        <div>
+          <div class="meta">Expanded books</div>
+          <h3>Reader scaffold books</h3>
+          <p class="linkrow">${linkList(expandedBooks)}</p>
+        </div>
+      `;
+      grid.appendChild(readerList);
+
+      const mathList = document.createElement("article");
+      mathList.className = "item";
+      mathList.innerHTML = `
+        <div>
+          <div class="meta">Math books</div>
+          <h3>Math Edition book designs</h3>
+          <p class="linkrow">${linkList(mathBooks)}</p>
+        </div>
+      `;
+      grid.appendChild(mathList);
+    }
+
+    function populateBookSelect() {
+      const select = document.getElementById("bookSelect");
+      allFeedbackChoices.forEach((label) => {
+        const option = document.createElement("option");
+        option.textContent = label;
+        option.value = label;
+        select.appendChild(option);
+      });
+    }
+
+    function slugify(value) {
+      return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "feedback";
+    }
+
+    function formData() {
+      const form = document.getElementById("feedbackForm");
+      return Object.fromEntries(new FormData(form).entries());
+    }
+
+    function feedbackMarkdown() {
+      const data = formData();
+      const timestamp = new Date().toISOString();
+      return `# Reader Feedback
+
+Submitted: ${timestamp}
+
+## Reader
+
+- Name: ${data.readerName || "Not provided"}
+- Email: ${data.readerEmail || "Not provided"}
+
+## Draft
+
+- Book or draft: ${data.bookRead}
+- Amount read: ${data.amountRead}
+- Clarity: ${data.clarity}
+- Pace: ${data.pace}
+
+## Where did you slow down, pause, or feel confused?
+
+${data.confusion || "No response."}
+
+## What felt especially clear or worth keeping?
+
+${data.clearKeepers || "No response."}
+
+## Where did you want another example, image, exercise, or explanation?
+
+${data.needsMore || "No response."}
+
+## Did the order of ideas feel natural?
+
+${data.sequence || "No response."}
+
+## Other notes
+
+${data.otherNotes || "No response."}
+`;
+    }
+
+    function updateOutput() {
+      document.getElementById("feedbackOutput").value = feedbackMarkdown();
+    }
+
+    function downloadFeedback() {
+      const data = formData();
+      const filename = `${new Date().toISOString().slice(0, 10)}-${slugify(data.bookRead)}-reader-feedback.md`;
+      const blob = new Blob([feedbackMarkdown()], { type: "text/markdown;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    async function copyFeedback() {
+      const output = document.getElementById("feedbackOutput");
+      output.select();
+      try {
+        await navigator.clipboard.writeText(output.value);
+      } catch (error) {
+        document.execCommand("copy");
+      }
+    }
+
+    renderDrafts();
+    populateBookSelect();
+    updateOutput();
+
+    document.getElementById("feedbackForm").addEventListener("input", updateOutput);
+    document.getElementById("downloadFeedback").addEventListener("click", downloadFeedback);
+    document.getElementById("copyFeedback").addEventListener("click", copyFeedback);
+  </script>
+</body>
+</html>

@@ -32,6 +32,14 @@ materials, and generated PDFs for Book 1.
 **Audience:** general readers, curious learners, early reviewers, and future mathematical-edition readers  
 **Publication status:** private review draft; not final publication
 
+## Reader portal
+
+The repository includes a static GitHub Pages reader portal in `docs/`.
+
+The portal gathers current drafts, links to the Reader Edition and Math Edition scaffolds, and includes a no-account feedback form that generates a downloadable Markdown feedback file in the reader's browser.
+
+GitHub Pages deployment is configured by `.github/workflows/pages.yml`.
+
 The M1 reviewer copy includes:
 
 - Preface
