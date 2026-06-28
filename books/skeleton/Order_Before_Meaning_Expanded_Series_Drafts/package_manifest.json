@@ -2,8 +2,9 @@
   "project": "Order Before Meaning",
   "package": "Expanded Series Drafts",
   "edition": "Seed Drafts",
-  "current_refinement": "Books 3 through 12 expanded first-pass drafts added; next recommended move is a continuity review of the full scaffold.",
+  "current_refinement": "Books 3 through 12 expanded first-pass drafts added; first backward continuity pass completed from Book 12 toward Book 0.",
   "books_generated": [
+    "Backward Continuity Review",
     "Book 0: Before Order",
     "Book 1.5: Names After Noticing",
     "Book 2.5: Undoing and Returning",

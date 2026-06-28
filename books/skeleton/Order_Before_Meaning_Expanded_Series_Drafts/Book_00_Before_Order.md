@@ -86,6 +86,24 @@ It groups.
 
 It asks what belongs together.
 
+It also leaves things out.
+
+When we look at the cup, we may notice its color and ignore its weight.
+
+When we listen to a rhythm, we may notice the beat and ignore the room.
+
+This is not failure.
+
+It is how attention begins.
+
+Later, when the series reaches representation and models, this same act will return with more responsibility.
+
+Every careful view asks:
+
+What am I attending to?
+
+What am I leaving aside?
+
 The reader does not need to know formal mathematics to begin. They only need to notice that their own attention already performs quiet acts of structure.
 
 ## Chapter Four: Confusion Is Often Early Structure
@@ -117,4 +135,3 @@ You can look first.
 You can notice first.
 
 Meaning can arrive later.
-

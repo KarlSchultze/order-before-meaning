@@ -146,6 +146,30 @@ The better question is:
 
 Good for what?
 
+And after that:
+
+Good for whom?
+
+A representation can guide action.
+
+A graph can make a change look urgent.
+
+A map can make one path look natural and another invisible.
+
+A table can make one category easy to compare and another hard to notice.
+
+This does not make representation suspicious by default.
+
+It makes representation responsible.
+
+Every view asks for judgment:
+
+What purpose shaped this view?
+
+Who might rely on it?
+
+What could happen if we forget what it hides?
+
 ---
 
 ## Chapter Three: Tables
@@ -549,4 +573,3 @@ Structure asks what survives that movement.
 For now, the reader can carry this sentence:
 
 To understand a representation, ask what it shows, what it hides, and what remains the same when the view changes.
-

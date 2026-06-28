@@ -421,6 +421,26 @@ Uncontrolled error is the danger.
 
 Known error can become part of understanding.
 
+Known uncertainty should be visible.
+
+If an answer is approximate, the reader should not hide the approximation.
+
+They should say:
+
+about this much,
+
+between these bounds,
+
+within this tolerance,
+
+with this much possible error.
+
+This habit prepares modeling.
+
+A model that admits uncertainty can still be useful.
+
+A model that hides uncertainty may appear stronger than it is.
+
 ---
 
 ## Chapter Eleven: From Approximation to Limits
@@ -448,4 +468,3 @@ Limits ask what happens when control becomes arbitrarily close.
 For now, the reader can carry this sentence:
 
 Approximation is not failed exactness; it is the art of knowing how close we are, how much error remains, and whether that is enough.
-

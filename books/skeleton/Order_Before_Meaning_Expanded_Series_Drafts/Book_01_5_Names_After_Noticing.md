@@ -60,6 +60,38 @@ What does it help us remember?
 
 If there is no answer, the word is too early.
 
+## Chapter Five: Names as Recognition
+
+A good mathematical name should feel like recognition.
+
+The reader should think:
+
+I have seen this.
+
+Now I know what it is called.
+
+The name does not create the pattern.
+
+It gathers the pattern.
+
+This matters because a single thing may carry several meanings.
+
+A number can count.
+
+It can measure.
+
+It can locate.
+
+It can label.
+
+It can encode.
+
+The right name depends on what role the thing is playing.
+
+So naming is not merely attaching a word.
+
+It is deciding what layer of meaning we are trying to hold.
+
 ## Closing
 
 This bridge book protects the series from two mistakes:
@@ -67,4 +99,3 @@ This bridge book protects the series from two mistakes:
 refusing formal language entirely,
 
 and introducing formal language before it has earned its place.
-

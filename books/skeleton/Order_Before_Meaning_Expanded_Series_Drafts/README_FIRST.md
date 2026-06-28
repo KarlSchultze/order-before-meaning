@@ -7,6 +7,7 @@ These are **seed drafts**, not final books. They are meant to preserve the teach
 ## Included
 
 - `00_SERIES_MAP.md`
+- `03_BACKWARD_CONTINUITY_REVIEW.md`
 - `Book_00_Before_Order.md`
 - `Book_01_5_Names_After_Noticing.md`
 - `Book_02_5_Undoing_and_Returning.md`
@@ -61,6 +62,8 @@ Book One and Book Two remain the foundation. The new books should be treated as 
 `Book_12_Meaning_After_Order_EXPANDED.md` is now the current recommended continuation after expanded Book Eleven.
 
 Books 3 through 12 now have expanded first-pass drafts. The next recommended move is a continuity review of the whole scaffold before generating the Math Edition.
+
+`03_BACKWARD_CONTINUITY_REVIEW.md` records the first backward continuity pass from Book 12 toward Book 0.
 
 The most likely future work is expansion, not replacement:
 

@@ -594,6 +594,16 @@ A model can be useful while remaining approximate.
 
 The reader is now ready for that distinction.
 
+This distinction also protects proof.
+
+Proof should not be blamed when a model uses poor assumptions.
+
+If the reasoning follows correctly from the assumptions, the proof has done its job.
+
+The next question belongs to modeling:
+
+Do these assumptions fit the world well enough for this purpose?
+
 Book Ten teaches care inside reasoning.
 
 Book Eleven will teach care when reasoning meets the world.

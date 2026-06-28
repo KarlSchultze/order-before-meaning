@@ -415,6 +415,8 @@ Use if Book 9 becomes central.
 
 Do not expand all books evenly.
 
-Books 3 through 12 now have expanded first-pass drafts. Next, review the whole scaffold for continuity, missing bridge books, and places where examples or reader exercises are needed before moving into the Math Edition.
+Books 3 through 12 now have expanded first-pass drafts. A first backward continuity pass has been completed in `03_BACKWARD_CONTINUITY_REVIEW.md`.
+
+Next, review the whole scaffold for missing worked examples and reader exercises before moving into the Math Edition.
 
 The series should grow like a path being walked, not like an encyclopedia being filled.
