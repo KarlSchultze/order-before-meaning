@@ -2,7 +2,7 @@
   "project": "Order Before Meaning",
   "package": "Expanded Series Drafts",
   "edition": "Seed Drafts",
-  "current_refinement": "Books 3 through 11 expanded first-pass drafts added; Book 12 is the next recommended expansion target.",
+  "current_refinement": "Books 3 through 12 expanded first-pass drafts added; next recommended move is a continuity review of the full scaffold.",
   "books_generated": [
     "Book 0: Before Order",
     "Book 1.5: Names After Noticing",
@@ -28,7 +28,8 @@
     "Book 10 Expanded: Proof as Careful Seeing",
     "Book 11: Models and Worlds",
     "Book 11 Expanded: Models and Worlds",
-    "Book 12: Meaning After Order"
+    "Book 12: Meaning After Order",
+    "Book 12 Expanded: Meaning After Order"
   ],
   "notes": "Book 1 exists as the foundation. Book 2 was previously generated as Rules That Move. These files extend the series arc and identify possible insertion points."
 }

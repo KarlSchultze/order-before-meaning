@@ -335,7 +335,7 @@ Next pass should add more concrete worked model examples and reader exercises, e
 
 ### Book 12: Meaning After Order
 
-This is now the next recommended expansion target.
+Expanded first-pass draft completed in `Book_12_Meaning_After_Order_EXPANDED.md`.
 
 Book 12 should gather the whole series and return to the guiding sentence: meaning emerges after order, action, relation, structure, approximation, proof, and model have become visible.
 
@@ -349,6 +349,21 @@ Expand around:
 - what the reader can now do,
 - responsible abstraction,
 - ending with invitation rather than summary alone.
+
+Current status:
+
+- return to simple marks introduced,
+- attention as first discipline introduced,
+- order before terminology restated,
+- meaning as layered introduced,
+- each major book arc gathered,
+- formal language as recognition introduced,
+- human thread introduced,
+- series posture articulated,
+- meaning after order named directly,
+- ending as renewed beginning established.
+
+Next pass should add more reader-facing exercises and possibly a short closing reflection for each major arc if this becomes a final Reader Edition.
 
 ## Likely Insert Books
 
@@ -400,6 +415,6 @@ Use if Book 9 becomes central.
 
 Do not expand all books evenly.
 
-Books 3 through 11 now feel like real continuations of the sequence. Next, expand Book 12 enough to gather the whole path and show how meaning emerges after order has been patiently seen.
+Books 3 through 12 now have expanded first-pass drafts. Next, review the whole scaffold for continuity, missing bridge books, and places where examples or reader exercises are needed before moving into the Math Edition.
 
 The series should grow like a path being walked, not like an encyclopedia being filled.

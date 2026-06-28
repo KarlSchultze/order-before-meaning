@@ -86,6 +86,8 @@ Status: expanded first-pass draft completed.
 
 The closing book returns to the whole series. It asks how meaning emerges from order, action, relation, structure, proof, and model.
 
+Status: expanded first-pass draft completed.
+
 ## Likely Insertions
 
 ### Possible Book 1.5: Names After Noticing
