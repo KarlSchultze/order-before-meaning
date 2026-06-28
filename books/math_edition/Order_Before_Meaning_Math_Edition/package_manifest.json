@@ -1,0 +1,28 @@
+{
+  "project": "Order Before Meaning",
+  "package": "Math Edition",
+  "edition": "First-Pass Series Design",
+  "current_refinement": "Math Edition scaffold created for the full canonical sequence from Book 0 through Book 12.",
+  "status": "design scaffold",
+  "next_recommended_expansion": "Book_03_Relations_Before_Objects_MATH.md",
+  "books_generated": [
+    "Book 0 Math: Before Order",
+    "Book 1 Math: Order Before Meaning",
+    "Book 1.5 Math: Names After Noticing",
+    "Book 2 Math: Rules That Move",
+    "Book 2.5 Math: Undoing and Returning",
+    "Book 3 Math: Relations Before Objects",
+    "Book 4 Math: Spaces We Can Move In",
+    "Book 4.5 Math: Distance and Closeness",
+    "Book 5 Math: Measures of Change",
+    "Book 6 Math: Patterns That Repeat",
+    "Book 7 Math: Many Views of the Same Thing",
+    "Book 8 Math: Structure That Survives",
+    "Book 9 Math: Approximation and Error",
+    "Book 9.5 Math: Limits Before Calculus",
+    "Book 10 Math: Proof as Careful Seeing",
+    "Book 11 Math: Models and Worlds",
+    "Book 12 Math: Meaning After Order"
+  ],
+  "notes": "This package formalizes the Reader Edition scaffold while preserving the order-before-meaning method."
+}
