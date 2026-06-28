@@ -1,0 +1,33 @@
+{
+  "project": "Order Before Meaning",
+  "package": "Expanded Series Drafts",
+  "edition": "Seed Drafts",
+  "current_refinement": "Books 3 through 10 expanded first-pass drafts added; Book 11 is the next recommended expansion target.",
+  "books_generated": [
+    "Book 0: Before Order",
+    "Book 1.5: Names After Noticing",
+    "Book 2.5: Undoing and Returning",
+    "Book 3: Relations Before Objects",
+    "Book 3 Expanded: Relations Before Objects",
+    "Book 4: Spaces We Can Move In",
+    "Book 4 Expanded: Spaces We Can Move In",
+    "Book 4.5: Distance and Closeness",
+    "Book 5: Measures of Change",
+    "Book 5 Expanded: Measures of Change",
+    "Book 6: Patterns That Repeat",
+    "Book 6 Expanded: Patterns That Repeat",
+    "Book 7: Many Views of the Same Thing",
+    "Book 7 Expanded: Many Views of the Same Thing",
+    "Book 8: Structure That Survives",
+    "Book 8 Expanded: Structure That Survives",
+    "Book 9: Approximation and Error",
+    "Book 9 Expanded: Approximation and Error",
+    "Book 9.5: Limits Before Calculus",
+    "Book 9.5 Expanded: Limits Before Calculus",
+    "Book 10: Proof as Careful Seeing",
+    "Book 10 Expanded: Proof as Careful Seeing",
+    "Book 11: Models and Worlds",
+    "Book 12: Meaning After Order"
+  ],
+  "notes": "Book 1 exists as the foundation. Book 2 was previously generated as Rules That Move. These files extend the series arc and identify possible insertion points."
+}
