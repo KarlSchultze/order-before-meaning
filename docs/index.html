@@ -253,6 +253,19 @@
       font-size: 14px;
     }
 
+    .textlink {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .item.unavailable {
+      opacity: 0.82;
+    }
+
+    .item.unavailable .meta {
+      color: var(--muted);
+    }
+
     .two-col {
       display: grid;
       grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
@@ -660,8 +673,17 @@
       "Other / multiple drafts"
     ];
 
+    function isBookAvailable(label) {
+      return /book\s*1(\s|$|-)/i.test(label) || /book\s*12(\s|$|-)/i.test(label);
+    }
+
     function linkList(items) {
-      return items.map(([label, path]) => `<a href="${repoBase + path}">${label}</a>`).join("");
+      return items.map(([label, path]) => {
+        if (isBookAvailable(label)) {
+          return `<a href="${repoBase + path}">${label}</a>`;
+        }
+        return `<span class="textlink">${label}</span>`;
+      }).join("");
     }
 
     function renderDrafts() {
@@ -669,14 +691,15 @@
       grid.innerHTML = "";
       drafts.forEach((draft) => {
         const item = document.createElement("article");
-        item.className = "item";
+        const available = isBookAvailable(draft.title);
+        item.className = available ? "item" : "item unavailable";
         item.innerHTML = `
           <div>
             <div class="meta">${draft.group}</div>
             <h3>${draft.title}</h3>
             <p>${draft.description}</p>
           </div>
-          <div class="linkrow"><a href="${draft.href}">Open draft</a></div>
+          <div class="linkrow">${available ? `<a href="${draft.href}">Open draft</a>` : `<span class="textlink">Listed for series context; not currently linked.</span>`}</div>
         `;
         grid.appendChild(item);
       });
