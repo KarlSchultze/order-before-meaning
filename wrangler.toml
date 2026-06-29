@@ -1,3 +1,8 @@
-name = "order-before-meaning-reader-portal"
-compatibility_date = "2026-06-28"
+name = "order-before-meaning"
 pages_build_output_dir = "docs"
+compatibility_date = "2026-06-28"
+
+[[d1_databases]]
+binding = "OBM_FEEDBACK_DB"
+database_name = "order-before-meaning-db"
+database_id = "86ad14d2-2dc7-4226-9905-e2e09be7a89f"
