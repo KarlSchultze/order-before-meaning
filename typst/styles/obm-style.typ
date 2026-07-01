@@ -1,4 +1,4 @@
-#let obm-book(body) = {
+﻿#let obm-book(body) = {
   set document(
     title: "Order Before Meaning",
     author: "Karl Schultze",
@@ -56,15 +56,15 @@
       inset: 16pt,
     )[
       #align(center + horizon)[
-        #text(size: 20pt, fill: rgb("#c8b690"))[Grand Theorem Watermark Placeholder]
+        #text(size: 20pt, fill: rgb("#c8b690"))[Reader Draft Watermark Placeholder]
         #v(0.2in)
-        #text(size: 54pt, fill: rgb("#ded4c2"))[○ □ △ ✶]
+        #text(size: 54pt, fill: rgb("#ded4c2"))[â—‹ â–¡ â–³ âœ¶]
       ]
     ]
     #v(0.45in)
     #text(size: 14pt)[Karl Schultze]
     #v(0.45in)
-    #text(size: 9pt, fill: rgb("#8b8173"))[English · Draft 1.0 · M1]
+    #text(size: 9pt, fill: rgb("#8b8173"))[English Â· Draft 1.0 Â· M1]
   ]
 ]
 
@@ -88,21 +88,21 @@
 
   #set par(first-line-indent: 0pt, leading: 0.8em)
 
-  Chapter One — Noticing Difference
+  Chapter One â€” Noticing Difference
 
-  Chapter Two — The Same Things, A Different Story
+  Chapter Two â€” The Same Things, A Different Story
 
-  Chapter Three — Stepping Back
+  Chapter Three â€” Stepping Back
 
-  Chapter Four — Following the Rules
+  Chapter Four â€” Following the Rules
 
-  Chapter Five — Turning Things Around
+  Chapter Five â€” Turning Things Around
 
-  Chapter Six — Coming Home Again
+  Chapter Six â€” Coming Home Again
 
-  Chapter Seven — What Never Changes?
+  Chapter Seven â€” What Never Changes?
 
-  Chapter Eight — Seeing the Whole Picture
+  Chapter Eight â€” Seeing the Whole Picture
 ]
 
 #let obm-chapter-opener(chapter, title, subtitle, icon) = [
@@ -131,3 +131,4 @@
   ]
   #pagebreak()
 ]
+

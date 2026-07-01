@@ -12,3 +12,8 @@ __pycache__/
 # Optional large generated caches
 .cache/
 build/
+
+# Private publication archive
+_archive_private/
+_private/
+research_private/
