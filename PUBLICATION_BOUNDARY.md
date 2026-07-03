@@ -1,13 +1,12 @@
 ﻿# Publication Boundary
 
-This repository is the limited public reader-draft surface for Order Before Meaning.
+This repository is the limited public site surface for Order Before Meaning. The reader-circle period is closed, and the books are no longer available publicly.
 
 ## Safe to Publish
 
-- Selected Reader's Edition drafts that are intentionally public.
-- Book 1 reader-circle PDF and supporting review materials.
+- Closed reader-circle notices.
 - Neutral educational descriptions about patterns, structure, and mathematical thinking.
-- Public feedback forms and deployment files that do not reveal private research direction.
+- Public deployment files that do not reveal private research direction.
 
 ## Keep Private
 
@@ -16,12 +15,13 @@ This repository is the limited public reader-draft surface for Order Before Mean
 - Application roadmaps or private technical motivations.
 - Any material that helps reconstruct unpublished work beyond the selected public reader draft.
 - Generated files that expose hidden drafts or private source material.
+- Book PDFs, manuscript source, or reader drafts unless they are intentionally republished later.
 
 ## Public Language
 
 Use neutral language such as:
 
-> This is an educational draft series exploring patterns, structure, and mathematical thinking.
+> The reader circle is now closed. The books are no longer available publicly through this portal.
 
 Future public-facing material should be reviewed against the private audit checklist before publication.
 

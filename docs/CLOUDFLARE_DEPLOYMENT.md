@@ -1,18 +1,16 @@
 # Cloudflare Reader Portal Deployment
 
-This setup keeps the reader experience simple:
+This setup keeps the public site simple:
 
-- readers open the public site;
-- readers read drafts and submit feedback without an account;
-- feedback is stored in a Cloudflare D1 database controlled by the project owner.
+- visitors open the public site;
+- visitors see that the reader-circle period is closed;
+- the books are no longer available publicly through the site.
 
 ## Project Shape
 
 ```text
 docs/
   index.html
-  drafts/
-    Order_Before_Meaning_Book1_ReaderCircle_v1.pdf
 functions/
   api/
     feedback.js
@@ -69,4 +67,4 @@ Once the domain is registered:
 
 ## Feedback Export
 
-The database stores one row per submission. The `markdown_backup` column keeps a readable copy of the full response, so feedback can later be exported into Markdown files, spreadsheets, or private project notes.
+The feedback database remains available for any future private or invitation-only feedback flow. The current public page does not expose book downloads.
