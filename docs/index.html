@@ -3,25 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Order Before Meaning - Book One</title>
-  <meta name="description" content="Order Before Meaning, Book One: Reader Circle Edition Draft 2 by Karl Schultze.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Order Before Meaning Reader Circle</title>
+  <meta name="description" content="The Order Before Meaning reader circle is closed and draft downloads are no longer publicly available.">
   <style>
     :root {
       --ink: #1f2730;
-      --muted: #6b6259;
+      --muted: #61584f;
       --paper: #fbfaf7;
-      --warm: #bda77d;
       --line: #d8cab4;
       --soft: #f2eee7;
-      --white: #ffffff;
+      --accent: #bda77d;
+      --panel: #ffffff;
+      --radius: 8px;
     }
 
     * {
       box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
     }
 
     body {
@@ -29,237 +27,163 @@
       color: var(--ink);
       background: var(--paper);
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.58;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    .hero {
-      min-height: 92vh;
-      display: grid;
-      place-items: center;
-      padding: 34px 20px 54px;
-      position: relative;
-      overflow: hidden;
-      background:
-        linear-gradient(90deg, rgba(251, 250, 247, 0.96), rgba(251, 250, 247, 0.82) 52%, rgba(251, 250, 247, 0.54)),
-        url("assets/book1-draft2-cover.png") right center / auto 105% no-repeat,
-        var(--paper);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .hero-inner {
-      width: min(1080px, 100%);
-    }
-
-    .kicker {
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: 15px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 0;
-      max-width: 680px;
-      color: var(--ink);
-      font-size: clamp(48px, 8vw, 98px);
-      line-height: 0.95;
-      letter-spacing: 0;
-    }
-
-    .subtitle {
-      margin: 28px 0 0;
-      max-width: 610px;
-      color: var(--muted);
-      font-size: clamp(20px, 2.5vw, 27px);
-      line-height: 1.35;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 34px;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 46px;
-      padding: 11px 18px;
-      border: 1px solid var(--ink);
-      background: var(--ink);
-      color: var(--white);
-      text-decoration: none;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 15px;
-      font-weight: 650;
-    }
-
-    .button.secondary {
-      background: transparent;
-      color: var(--ink);
-      border-color: var(--line);
+      line-height: 1.6;
     }
 
     main {
       width: min(980px, calc(100% - 40px));
       margin: 0 auto;
-      padding: 54px 0 70px;
+      padding: 72px 0 76px;
     }
 
-    .intro {
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(220px, 0.8fr);
-      gap: 42px;
-      align-items: start;
+    .kicker {
+      margin: 0 0 18px;
+      color: var(--accent);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 840px;
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(42px, 7vw, 82px);
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 760px;
+      margin: 28px 0 0;
+      color: var(--muted);
+      font-size: clamp(20px, 2.4vw, 26px);
+      line-height: 1.38;
+    }
+
+    .notice {
+      margin-top: 34px;
+      max-width: 760px;
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--accent);
+      background: var(--panel);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .notice strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--ink);
+      font-size: 19px;
+    }
+
+    section {
+      margin-top: 56px;
+      padding-top: 36px;
+      border-top: 1px solid var(--line);
     }
 
     h2 {
       margin: 0 0 16px;
-      font-size: clamp(30px, 4vw, 46px);
+      font-size: clamp(30px, 4vw, 44px);
       line-height: 1.08;
       letter-spacing: 0;
     }
 
     p {
+      max-width: 790px;
       margin: 0 0 18px;
       color: var(--muted);
       font-size: 19px;
     }
 
-    .facts {
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      padding: 18px 0;
-      color: var(--muted);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 14px;
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
     }
 
-    .facts div + div {
-      margin-top: 10px;
+    .item {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      padding: 18px;
+      min-height: 168px;
     }
 
-    .label {
-      display: block;
+    .item h3 {
+      margin: 0 0 9px;
       color: var(--ink);
-      font-weight: 700;
-      margin-bottom: 1px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.25;
     }
 
-    .chapters {
-      margin-top: 54px;
-      padding-top: 34px;
-      border-top: 1px solid var(--line);
-    }
-
-    .chapter-list {
-      columns: 2;
-      column-gap: 48px;
-      padding: 0;
-      margin: 22px 0 0;
-      list-style: none;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    .chapter-list li {
-      break-inside: avoid;
-      margin: 0 0 10px;
+    .item p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
     }
 
     footer {
+      margin-top: 58px;
+      padding-top: 24px;
       border-top: 1px solid var(--line);
-      padding: 24px 20px 34px;
       color: var(--muted);
-      text-align: center;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       font-size: 13px;
     }
 
     @media (max-width: 760px) {
-      .hero {
-        min-height: 88vh;
-        background:
-          linear-gradient(rgba(251, 250, 247, 0.92), rgba(251, 250, 247, 0.88)),
-          url("assets/book1-draft2-cover.png") center bottom / 84% auto no-repeat,
-          var(--paper);
-        align-items: start;
-        padding-top: 44px;
+      main {
+        padding-top: 52px;
       }
 
-      .intro {
+      .grid {
         grid-template-columns: 1fr;
-      }
-
-      .chapter-list {
-        columns: 1;
       }
     }
   </style>
 </head>
 <body>
-  <section class="hero">
-    <div class="hero-inner">
-      <p class="kicker">Reader Circle Edition - Draft 2</p>
-      <h1>Order Before Meaning</h1>
-      <p class="subtitle">Book One begins with a simple habit: notice order before rushing to meaning.</p>
-      <div class="actions">
-        <a class="button" href="downloads/Order_Before_Meaning_Book1_ReaderCircle_Draft2.pdf">Open the PDF</a>
-        <a class="button secondary" href="downloads/Order_Before_Meaning_Book1_ReaderCircle_Draft2.pdf" download>Download Draft 2</a>
-      </div>
-    </div>
-  </section>
-
   <main>
-    <section class="intro">
-      <div>
-        <h2>Book One: Order Before Meaning</h2>
-        <p>This reader draft is for people who want to rebuild mathematical intuition from the ground up, beginning with difference, arrangement, rules, reversal, and the question of what remains.</p>
-        <p>It is not a traditional textbook. It is a quiet first step into seeing structure before naming it.</p>
+    <p class="kicker">Order Before Meaning</p>
+    <h1>Thank you for participating.</h1>
+    <p class="lead">The Reader Circle has ended, and the public draft links are no longer available through this site.</p>
+
+    <div class="notice">
+      <strong>Draft access is closed.</strong>
+      Thank you to everyone who read, noticed, questioned, and sent back careful feedback. Your attention helped test the first public shape of this project.
+    </div>
+
+    <section>
+      <h2>What Comes Next</h2>
+      <p>Future drafts will use reader feedback to strengthen the series. The next revision stage will add more figures and diagrams so each chapter gives readers more visual structure to hold onto as they read.</p>
+      <p>The goal is to make the books feel closer to standard textbooks in one important way: every chapter should give the reader enough graphics, examples, and visual anchors to conceptualize the idea before formal language arrives.</p>
+
+      <div class="grid" aria-label="Future revision priorities">
+        <div class="item">
+          <h3>More Figures</h3>
+          <p>Chapters will include clearer visual anchors for the core ideas, not only prose explanations.</p>
+        </div>
+        <div class="item">
+          <h3>Better Diagrams</h3>
+          <p>Diagrams will help readers see relationships, movement, structure, and what remains unchanged.</p>
+        </div>
+        <div class="item">
+          <h3>Textbook Clarity</h3>
+          <p>The reader path will stay calm and accessible while gaining more of the visual support expected from standard textbooks.</p>
+        </div>
       </div>
-
-      <aside class="facts" aria-label="Book details">
-        <div>
-          <span class="label">Author</span>
-          Karl Schultze
-        </div>
-        <div>
-          <span class="label">Edition</span>
-          Reader Circle Edition
-        </div>
-        <div>
-          <span class="label">Release</span>
-          Draft 2
-        </div>
-        <div>
-          <span class="label">Format</span>
-          6x9 PDF, 33 pages
-        </div>
-      </aside>
     </section>
 
-    <section class="chapters">
-      <h2>Contents</h2>
-      <ol class="chapter-list">
-        <li>Chapter One - Noticing Difference</li>
-        <li>Chapter Two - The Same Things, A Different Story</li>
-        <li>Chapter Three - Stepping Back</li>
-        <li>Chapter Four - Following the Rules</li>
-        <li>Chapter Five - Turning Things Around</li>
-        <li>Chapter Six - Coming Home Again</li>
-        <li>Chapter Seven - What Never Changes?</li>
-        <li>Chapter Eight - Seeing the Whole Picture</li>
-      </ol>
-    </section>
+    <footer>Order Before Meaning by Karl Schultze.</footer>
   </main>
-
-  <footer>Order Before Meaning by Karl Schultze.</footer>
 </body>
 </html>
