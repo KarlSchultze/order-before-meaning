@@ -1,0 +1,996 @@
+{
+  "frontispiece": "assets\\frontispiece.png",
+  "section_visual_count": 165,
+  "sections": [
+    {
+      "index": 1,
+      "title": "The First Act Is Looking",
+      "kind": "path",
+      "file": "assets/section_visuals/section-001-the-first-act-is-looking.png"
+    },
+    {
+      "index": 2,
+      "title": "Noticing Is Not Naming",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-002-noticing-is-not-naming.png"
+    },
+    {
+      "index": 3,
+      "title": "Attention Has Shape",
+      "kind": "model",
+      "file": "assets/section_visuals/section-003-attention-has-shape.png"
+    },
+    {
+      "index": 4,
+      "title": "Confusion Is Often Early Structure",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-004-confusion-is-often-early-structure.png"
+    },
+    {
+      "index": 5,
+      "title": "Closing",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-005-closing.png"
+    },
+    {
+      "index": 6,
+      "title": "Noticing Difference",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-006-noticing-difference.png"
+    },
+    {
+      "index": 7,
+      "title": "The Same Things, A Different Story",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-007-the-same-things-a-different-story.png"
+    },
+    {
+      "index": 8,
+      "title": "Stepping Back",
+      "kind": "model",
+      "file": "assets/section_visuals/section-008-stepping-back.png"
+    },
+    {
+      "index": 9,
+      "title": "Following the Rules",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-009-following-the-rules.png"
+    },
+    {
+      "index": 10,
+      "title": "Turning Things Around",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-010-turning-things-around.png"
+    },
+    {
+      "index": 11,
+      "title": "Coming Home Again",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-011-coming-home-again.png"
+    },
+    {
+      "index": 12,
+      "title": "What Never Changes?",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-012-what-never-changes.png"
+    },
+    {
+      "index": 13,
+      "title": "Seeing the Whole Picture",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-013-seeing-the-whole-picture.png"
+    },
+    {
+      "index": 14,
+      "title": "Closing",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-014-closing.png"
+    },
+    {
+      "index": 15,
+      "title": "The Usefulness of a Name",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-015-the-usefulness-of-a-name.png"
+    },
+    {
+      "index": 16,
+      "title": "Definitions",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-016-definitions.png"
+    },
+    {
+      "index": 17,
+      "title": "Notation",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-017-notation.png"
+    },
+    {
+      "index": 18,
+      "title": "The Reader's Right to Ask Why",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-018-the-reader-s-right-to-ask-why.png"
+    },
+    {
+      "index": 19,
+      "title": "Names as Recognition",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-019-names-as-recognition.png"
+    },
+    {
+      "index": 20,
+      "title": "Closing",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-020-closing.png"
+    },
+    {
+      "index": 21,
+      "title": "A Rule Is Something You Can Follow",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-021-a-rule-is-something-you-can-follow.png"
+    },
+    {
+      "index": 22,
+      "title": "What Changes and What Survives",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-022-what-changes-and-what-survives.png"
+    },
+    {
+      "index": 23,
+      "title": "The Path of an Object",
+      "kind": "path",
+      "file": "assets/section_visuals/section-023-the-path-of-an-object.png"
+    },
+    {
+      "index": 24,
+      "title": "Doing One Rule After Another",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-024-doing-one-rule-after-another.png"
+    },
+    {
+      "index": 25,
+      "title": "Rules That Undo",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-025-rules-that-undo.png"
+    },
+    {
+      "index": 26,
+      "title": "Returning in One Step",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-026-returning-in-one-step.png"
+    },
+    {
+      "index": 27,
+      "title": "Fixed Points",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-027-fixed-points.png"
+    },
+    {
+      "index": 28,
+      "title": "Symmetry as Surviving Action",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-028-symmetry-as-surviving-action.png"
+    },
+    {
+      "index": 29,
+      "title": "Invariants",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-029-invariants.png"
+    },
+    {
+      "index": 30,
+      "title": "The Shape of a System",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-030-the-shape-of-a-system.png"
+    },
+    {
+      "index": 31,
+      "title": "Closing",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-031-closing.png"
+    },
+    {
+      "index": 32,
+      "title": "Undo",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-032-undo.png"
+    },
+    {
+      "index": 33,
+      "title": "Lost Information",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-033-lost-information.png"
+    },
+    {
+      "index": 34,
+      "title": "Returning by Repeating",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-034-returning-by-repeating.png"
+    },
+    {
+      "index": 35,
+      "title": "Symmetry",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-035-symmetry.png"
+    },
+    {
+      "index": 36,
+      "title": "Closing",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-036-closing.png"
+    },
+    {
+      "index": 37,
+      "title": "Between",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-037-between.png"
+    },
+    {
+      "index": 38,
+      "title": "The Pair",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-038-the-pair.png"
+    },
+    {
+      "index": 39,
+      "title": "Same in What Way?",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-039-same-in-what-way.png"
+    },
+    {
+      "index": 40,
+      "title": "Families of Sameness",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-040-families-of-sameness.png"
+    },
+    {
+      "index": 41,
+      "title": "Tables of Relation",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-041-tables-of-relation.png"
+    },
+    {
+      "index": 42,
+      "title": "Networks",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-042-networks.png"
+    },
+    {
+      "index": 43,
+      "title": "Ordering Relations",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-043-ordering-relations.png"
+    },
+    {
+      "index": 44,
+      "title": "Dependency",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-044-dependency.png"
+    },
+    {
+      "index": 45,
+      "title": "Relations That Compose",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-045-relations-that-compose.png"
+    },
+    {
+      "index": 46,
+      "title": "Objects Revisited",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-046-objects-revisited.png"
+    },
+    {
+      "index": 47,
+      "title": "Here and There",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-047-here-and-there.png"
+    },
+    {
+      "index": 48,
+      "title": "Line Spaces",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-048-line-spaces.png"
+    },
+    {
+      "index": 49,
+      "title": "Grid Spaces",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-049-grid-spaces.png"
+    },
+    {
+      "index": 50,
+      "title": "Nearness",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-050-nearness.png"
+    },
+    {
+      "index": 51,
+      "title": "Neighborhoods",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-051-neighborhoods.png"
+    },
+    {
+      "index": 52,
+      "title": "Paths",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-052-paths.png"
+    },
+    {
+      "index": 53,
+      "title": "Boundaries",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-053-boundaries.png"
+    },
+    {
+      "index": 54,
+      "title": "Discrete and Continuous Spaces",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-054-discrete-and-continuous-spaces.png"
+    },
+    {
+      "index": 55,
+      "title": "Coordinates as Chosen Reference",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-055-coordinates-as-chosen-reference.png"
+    },
+    {
+      "index": 56,
+      "title": "Abstract Spaces",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-056-abstract-spaces.png"
+    },
+    {
+      "index": 57,
+      "title": "From Space to Change",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-057-from-space-to-change.png"
+    },
+    {
+      "index": 58,
+      "title": "Close in What Sense?",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-058-close-in-what-sense.png"
+    },
+    {
+      "index": 59,
+      "title": "Measuring Distance",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-059-measuring-distance.png"
+    },
+    {
+      "index": 60,
+      "title": "Neighborhoods",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-060-neighborhoods.png"
+    },
+    {
+      "index": 61,
+      "title": "Continuity",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-061-continuity.png"
+    },
+    {
+      "index": 62,
+      "title": "Closing",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-062-closing.png"
+    },
+    {
+      "index": 63,
+      "title": "Something Changes",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-063-something-changes.png"
+    },
+    {
+      "index": 64,
+      "title": "More, Less, Faster, Slower",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-064-more-less-faster-slower.png"
+    },
+    {
+      "index": 65,
+      "title": "Change Per Step",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-065-change-per-step.png"
+    },
+    {
+      "index": 66,
+      "title": "Slope Before Formula",
+      "kind": "path",
+      "file": "assets/section_visuals/section-066-slope-before-formula.png"
+    },
+    {
+      "index": 67,
+      "title": "Steady Change",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-067-steady-change.png"
+    },
+    {
+      "index": 68,
+      "title": "Changing Change",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-068-changing-change.png"
+    },
+    {
+      "index": 69,
+      "title": "Accumulation",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-069-accumulation.png"
+    },
+    {
+      "index": 70,
+      "title": "Area as Accumulated Change",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-070-area-as-accumulated-change.png"
+    },
+    {
+      "index": 71,
+      "title": "Approaching",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-071-approaching.png"
+    },
+    {
+      "index": 72,
+      "title": "When Small Changes Matter",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-072-when-small-changes-matter.png"
+    },
+    {
+      "index": 73,
+      "title": "From Change to Pattern",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-073-from-change-to-pattern.png"
+    },
+    {
+      "index": 74,
+      "title": "Again",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-074-again.png"
+    },
+    {
+      "index": 75,
+      "title": "Rhythm",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-075-rhythm.png"
+    },
+    {
+      "index": 76,
+      "title": "Cycles",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-076-cycles.png"
+    },
+    {
+      "index": 77,
+      "title": "Clocks",
+      "kind": "path",
+      "file": "assets/section_visuals/section-077-clocks.png"
+    },
+    {
+      "index": 78,
+      "title": "Remainders as Positions",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-078-remainders-as-positions.png"
+    },
+    {
+      "index": 79,
+      "title": "Recurrence",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-079-recurrence.png"
+    },
+    {
+      "index": 80,
+      "title": "Oscillation",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-080-oscillation.png"
+    },
+    {
+      "index": 81,
+      "title": "Prediction",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-081-prediction.png"
+    },
+    {
+      "index": 82,
+      "title": "Hidden Periods",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-082-hidden-periods.png"
+    },
+    {
+      "index": 83,
+      "title": "Return and Structure",
+      "kind": "path",
+      "file": "assets/section_visuals/section-083-return-and-structure.png"
+    },
+    {
+      "index": 84,
+      "title": "From Repetition to Representation",
+      "kind": "model",
+      "file": "assets/section_visuals/section-084-from-repetition-to-representation.png"
+    },
+    {
+      "index": 85,
+      "title": "The Same Walk, Four Forms",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-085-the-same-walk-four-forms.png"
+    },
+    {
+      "index": 86,
+      "title": "Showing and Hiding",
+      "kind": "model",
+      "file": "assets/section_visuals/section-086-showing-and-hiding.png"
+    },
+    {
+      "index": 87,
+      "title": "Tables",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-087-tables.png"
+    },
+    {
+      "index": 88,
+      "title": "Graphs",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-088-graphs.png"
+    },
+    {
+      "index": 89,
+      "title": "Equations",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-089-equations.png"
+    },
+    {
+      "index": 90,
+      "title": "Diagrams",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-090-diagrams.png"
+    },
+    {
+      "index": 91,
+      "title": "Words",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-091-words.png"
+    },
+    {
+      "index": 92,
+      "title": "Translation",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-092-translation.png"
+    },
+    {
+      "index": 93,
+      "title": "When Representations Disagree",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-093-when-representations-disagree.png"
+    },
+    {
+      "index": 94,
+      "title": "The Thing and the View",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-094-the-thing-and-the-view.png"
+    },
+    {
+      "index": 95,
+      "title": "From Representation to Structure",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-095-from-representation-to-structure.png"
+    },
+    {
+      "index": 96,
+      "title": "Different Surface, Same Arrangement",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-096-different-surface-same-arrangement.png"
+    },
+    {
+      "index": 97,
+      "title": "Renaming Without Changing",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-097-renaming-without-changing.png"
+    },
+    {
+      "index": 98,
+      "title": "The Same Pattern Elsewhere",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-098-the-same-pattern-elsewhere.png"
+    },
+    {
+      "index": 99,
+      "title": "Conservation",
+      "kind": "transform",
+      "file": "assets/section_visuals/section-099-conservation.png"
+    },
+    {
+      "index": 100,
+      "title": "Invariant",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-100-invariant.png"
+    },
+    {
+      "index": 101,
+      "title": "Classification",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-101-classification.png"
+    },
+    {
+      "index": 102,
+      "title": "Equivalence",
+      "kind": "relation",
+      "file": "assets/section_visuals/section-102-equivalence.png"
+    },
+    {
+      "index": 103,
+      "title": "Structure Through Change",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-103-structure-through-change.png"
+    },
+    {
+      "index": 104,
+      "title": "When Structure Does Not Survive",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-104-when-structure-does-not-survive.png"
+    },
+    {
+      "index": 105,
+      "title": "Why Mathematics Cares",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-105-why-mathematics-cares.png"
+    },
+    {
+      "index": 106,
+      "title": "From Structure to Approximation",
+      "kind": "model",
+      "file": "assets/section_visuals/section-106-from-structure-to-approximation.png"
+    },
+    {
+      "index": 107,
+      "title": "The Ruler Has Marks",
+      "kind": "model",
+      "file": "assets/section_visuals/section-107-the-ruler-has-marks.png"
+    },
+    {
+      "index": 108,
+      "title": "Estimate First",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-108-estimate-first.png"
+    },
+    {
+      "index": 109,
+      "title": "Error Is Information",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-109-error-is-information.png"
+    },
+    {
+      "index": 110,
+      "title": "Bounds",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-110-bounds.png"
+    },
+    {
+      "index": 111,
+      "title": "Rounding",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-111-rounding.png"
+    },
+    {
+      "index": 112,
+      "title": "Tolerance",
+      "kind": "model",
+      "file": "assets/section_visuals/section-112-tolerance.png"
+    },
+    {
+      "index": 113,
+      "title": "Convergence",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-113-convergence.png"
+    },
+    {
+      "index": 114,
+      "title": "Useful Inexactness",
+      "kind": "observe",
+      "file": "assets/section_visuals/section-114-useful-inexactness.png"
+    },
+    {
+      "index": 115,
+      "title": "Error That Grows",
+      "kind": "model",
+      "file": "assets/section_visuals/section-115-error-that-grows.png"
+    },
+    {
+      "index": 116,
+      "title": "Approximation and Trust",
+      "kind": "model",
+      "file": "assets/section_visuals/section-116-approximation-and-trust.png"
+    },
+    {
+      "index": 117,
+      "title": "From Approximation to Limits",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-117-from-approximation-to-limits.png"
+    },
+    {
+      "index": 118,
+      "title": "Approaching Without Arriving",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-118-approaching-without-arriving.png"
+    },
+    {
+      "index": 119,
+      "title": "The Gap",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-119-the-gap.png"
+    },
+    {
+      "index": 120,
+      "title": "Closer Than Any Chosen Closeness",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-120-closer-than-any-chosen-closeness.png"
+    },
+    {
+      "index": 121,
+      "title": "Getting Trapped",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-121-getting-trapped.png"
+    },
+    {
+      "index": 122,
+      "title": "Stable Destination",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-122-stable-destination.png"
+    },
+    {
+      "index": 123,
+      "title": "Infinite Processes, Finite Meaning",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-123-infinite-processes-finite-meaning.png"
+    },
+    {
+      "index": 124,
+      "title": "Boundaries That Are Not Crossed",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-124-boundaries-that-are-not-crossed.png"
+    },
+    {
+      "index": 125,
+      "title": "When the Limit Does Not Exist",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-125-when-the-limit-does-not-exist.png"
+    },
+    {
+      "index": 126,
+      "title": "The Limit as a Promise About Error",
+      "kind": "represent",
+      "file": "assets/section_visuals/section-126-the-limit-as-a-promise-about-error.png"
+    },
+    {
+      "index": 127,
+      "title": "Why Calculus Needs This",
+      "kind": "measure",
+      "file": "assets/section_visuals/section-127-why-calculus-needs-this.png"
+    },
+    {
+      "index": 128,
+      "title": "From Limits to Proof",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-128-from-limits-to-proof.png"
+    },
+    {
+      "index": 129,
+      "title": "Closing",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-129-closing.png"
+    },
+    {
+      "index": 130,
+      "title": "Examples Are Not Enough",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-130-examples-are-not-enough.png"
+    },
+    {
+      "index": 131,
+      "title": "The Shape of a Claim",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-131-the-shape-of-a-claim.png"
+    },
+    {
+      "index": 132,
+      "title": "Counterexample",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-132-counterexample.png"
+    },
+    {
+      "index": 133,
+      "title": "Assumptions",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-133-assumptions.png"
+    },
+    {
+      "index": 134,
+      "title": "Following the If",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-134-following-the-if.png"
+    },
+    {
+      "index": 135,
+      "title": "Necessary and Sufficient",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-135-necessary-and-sufficient.png"
+    },
+    {
+      "index": 136,
+      "title": "If and Only If",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-136-if-and-only-if.png"
+    },
+    {
+      "index": 137,
+      "title": "Direct Proof",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-137-direct-proof.png"
+    },
+    {
+      "index": 138,
+      "title": "Proof by Contradiction",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-138-proof-by-contradiction.png"
+    },
+    {
+      "index": 139,
+      "title": "Induction",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-139-induction.png"
+    },
+    {
+      "index": 140,
+      "title": "Proof and Structure",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-140-proof-and-structure.png"
+    },
+    {
+      "index": 141,
+      "title": "Proof as Explanation",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-141-proof-as-explanation.png"
+    },
+    {
+      "index": 142,
+      "title": "When Proof Is Too Soon",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-142-when-proof-is-too-soon.png"
+    },
+    {
+      "index": 143,
+      "title": "From Proof to Models",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-143-from-proof-to-models.png"
+    },
+    {
+      "index": 144,
+      "title": "Closing",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-144-closing.png"
+    },
+    {
+      "index": 145,
+      "title": "A Map Is Not the City",
+      "kind": "model",
+      "file": "assets/section_visuals/section-145-a-map-is-not-the-city.png"
+    },
+    {
+      "index": 146,
+      "title": "The Model Has a Purpose",
+      "kind": "model",
+      "file": "assets/section_visuals/section-146-the-model-has-a-purpose.png"
+    },
+    {
+      "index": 147,
+      "title": "Assumptions Are the Doorway",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-147-assumptions-are-the-doorway.png"
+    },
+    {
+      "index": 148,
+      "title": "What the Model Preserves",
+      "kind": "model",
+      "file": "assets/section_visuals/section-148-what-the-model-preserves.png"
+    },
+    {
+      "index": 149,
+      "title": "What the Model Leaves Out",
+      "kind": "model",
+      "file": "assets/section_visuals/section-149-what-the-model-leaves-out.png"
+    },
+    {
+      "index": 150,
+      "title": "Useful Simplification",
+      "kind": "model",
+      "file": "assets/section_visuals/section-150-useful-simplification.png"
+    },
+    {
+      "index": 151,
+      "title": "Prediction",
+      "kind": "model",
+      "file": "assets/section_visuals/section-151-prediction.png"
+    },
+    {
+      "index": 152,
+      "title": "Explanation",
+      "kind": "model",
+      "file": "assets/section_visuals/section-152-explanation.png"
+    },
+    {
+      "index": 153,
+      "title": "Failure Modes",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-153-failure-modes.png"
+    },
+    {
+      "index": 154,
+      "title": "Approximation Inside Models",
+      "kind": "model",
+      "file": "assets/section_visuals/section-154-approximation-inside-models.png"
+    },
+    {
+      "index": 155,
+      "title": "Sensitivity",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-155-sensitivity.png"
+    },
+    {
+      "index": 156,
+      "title": "Models and People",
+      "kind": "model",
+      "file": "assets/section_visuals/section-156-models-and-people.png"
+    },
+    {
+      "index": 157,
+      "title": "The Model Is Not the Authority",
+      "kind": "model",
+      "file": "assets/section_visuals/section-157-the-model-is-not-the-authority.png"
+    },
+    {
+      "index": 158,
+      "title": "From Models to Meaning",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-158-from-models-to-meaning.png"
+    },
+    {
+      "index": 159,
+      "title": "Closing",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-159-closing.png"
+    },
+    {
+      "index": 160,
+      "title": "The Return",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-160-the-return.png"
+    },
+    {
+      "index": 161,
+      "title": "Meaning Is Layered",
+      "kind": "model",
+      "file": "assets/section_visuals/section-161-meaning-is-layered.png"
+    },
+    {
+      "index": 162,
+      "title": "Formal Language as Recognition",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-162-formal-language-as-recognition.png"
+    },
+    {
+      "index": 163,
+      "title": "The Human Thread",
+      "kind": "cycle",
+      "file": "assets/section_visuals/section-163-the-human-thread.png"
+    },
+    {
+      "index": 164,
+      "title": "What the Series Has Been Teaching",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-164-what-the-series-has-been-teaching.png"
+    },
+    {
+      "index": 165,
+      "title": "Closing",
+      "kind": "proof",
+      "file": "assets/section_visuals/section-165-closing.png"
+    }
+  ]
+}
