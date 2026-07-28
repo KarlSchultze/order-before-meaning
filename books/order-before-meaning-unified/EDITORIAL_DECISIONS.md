@@ -1,6 +1,6 @@
 # Editorial Decisions
 
-- Preserved the requested five-volume, seventeen-chapter architecture.
+- Preserved the requested five-part, seventeen-chapter architecture.
 - Made former books chapters and former chapters candidate sections.
 - Used Book One conservatively as the voice reference and removed its obsolete Reader Circle front matter and future-book previews.
 - Used expanded Draft 2 files as primary maps for Chapters 6, 7, 9-16; used seeds to check simplicity and omitted duplicate parallel prose.

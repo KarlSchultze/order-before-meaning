@@ -1,6 +1,6 @@
 # Unified Outline
 
-## Volume I — Attention and Language
+## Part I — Attention and Language
 
 We begin with attention because every later distinction depends on it. Before a name can help, there must be something we have learned to see. In these chapters we look, arrange, compare, and only then ask language to carry what has become visible.
 
@@ -31,7 +31,7 @@ We begin with attention because every later distinction depends on it. Before a 
 - Terminology: introduced only where the selected source earns it.
 - Continuity: the chapter answers the previous chapter's open need and prepares the conceptual requirement of Chapter 4.
 
-## Volume II — Action and Relation
+## Part II — Action and Relation
 
 Order does not stay still. A rule acts on it; one action follows another; some changes can be undone and some cannot. Once movement matters, the relations among things begin to tell us as much as the things themselves.
 
@@ -62,7 +62,7 @@ Order does not stay still. A rule acts on it; one action follows another; some c
 - Terminology: introduced only where the selected source earns it.
 - Continuity: the chapter answers the previous chapter's open need and prepares the conceptual requirement of Chapter 7.
 
-## Volume III — Space and Change
+## Part III — Space and Change
 
 A relation can become a path, and a path gives movement a setting. Now nearness, distance, rate, accumulation, and return can be examined as parts of one problem: how do we describe change without losing the structure through which it moves?
 
@@ -102,7 +102,7 @@ A relation can become a path, and a path gives movement a setting. Now nearness,
 - Terminology: introduced only where the selected source earns it.
 - Continuity: the chapter answers the previous chapter's open need and prepares the conceptual requirement of Chapter 11.
 
-## Volume IV — Representation and Structure
+## Part IV — Representation and Structure
 
 The same event can be shown in words, tables, graphs, diagrams, or equations. Each view reveals something and conceals something. That makes a new question unavoidable: what belongs to the view, and what survives when the view changes?
 
@@ -142,7 +142,7 @@ The same event can be shown in words, tables, graphs, diagrams, or equations. Ea
 - Terminology: introduced only where the selected source earns it.
 - Continuity: the chapter answers the previous chapter's open need and prepares the conceptual requirement of Chapter 15.
 
-## Volume V — Reasoning and Meaning
+## Part V — Reasoning and Meaning
 
 Approximation and limits force us to say exactly what our claims support. Proof continues that discipline; models carry it back into situations larger than the page. We can now return to meaning, not as a substitute for order, but as something order has made easier to recognize.
 

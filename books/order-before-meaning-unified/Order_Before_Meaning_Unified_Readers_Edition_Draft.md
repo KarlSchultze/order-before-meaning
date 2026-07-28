@@ -16,7 +16,7 @@ This work began with a human question: how do we recognize meaning? Again and ag
 
 Some examples here come from mathematics, but this is not a traditional textbook. You do not need an advanced mathematical background. I ask only that you look carefully, test the examples, and keep the questions that matter.
 
-The chapters were first developed as a series of short Reader's Edition books. Bringing them together required more than placing one after another. Repeated beginnings have been removed, related ideas have been joined, and the language of separate books has given way to one continuous path. The five volumes are pauses within that path, not separate publications.
+The chapters were first developed as a series of short Reader's Edition books. Bringing them together required more than placing one after another. Repeated beginnings have been removed, related ideas have been joined, and the language of separate books has given way to one continuous path. The five parts are pauses within that path, not separate publications.
 
 I have tried to keep the work modest. A simple observation should not be made grand merely because it can lead somewhere. It should be given enough room to become clear.
 
@@ -32,32 +32,32 @@ That delay is not an argument against definitions, notation, proof, or formal ma
 
 ## Contents
 
-- Volume I — Attention and Language
-  - Chapter 1 — Before Order
-  - Chapter 2 — Order Before Meaning
-  - Chapter 3 — Names After Noticing
-- Volume II — Action and Relation
-  - Chapter 4 — Rules That Move
-  - Chapter 5 — Undoing and Returning
-  - Chapter 6 — Relations Before Objects
-- Volume III — Space and Change
-  - Chapter 7 — Spaces We Can Move In
-  - Chapter 8 — Distance and Closeness
-  - Chapter 9 — Measures of Change
-  - Chapter 10 — Patterns That Repeat
-- Volume IV — Representation and Structure
-  - Chapter 11 — Many Views of the Same Thing
-  - Chapter 12 — Structure That Survives
-  - Chapter 13 — Approximation and Error
-  - Chapter 14 — Limits Before Calculus
-- Volume V — Reasoning and Meaning
-  - Chapter 15 — Proof as Careful Seeing
-  - Chapter 16 — Models and Worlds
-  - Chapter 17 — Meaning After Order
+- Part I — Attention and Language
+  - Chapter 1 — Before Order .... 4
+  - Chapter 2 — Order Before Meaning .... 7
+  - Chapter 3 — Names After Noticing .... 21
+- Part II — Action and Relation
+  - Chapter 4 — Rules That Move .... 25
+  - Chapter 5 — Undoing and Returning .... 35
+  - Chapter 6 — Relations Before Objects .... 38
+- Part III — Space and Change
+  - Chapter 7 — Spaces We Can Move In .... 49
+  - Chapter 8 — Distance and Closeness .... 58
+  - Chapter 9 — Measures of Change .... 61
+  - Chapter 10 — Patterns That Repeat .... 70
+- Part IV — Representation and Structure
+  - Chapter 11 — Many Views of the Same Thing .... 79
+  - Chapter 12 — Structure That Survives .... 88
+  - Chapter 13 — Approximation and Error .... 96
+  - Chapter 14 — Limits Before Calculus .... 104
+- Part V — Reasoning and Meaning
+  - Chapter 15 — Proof as Careful Seeing .... 113
+  - Chapter 16 — Models and Worlds .... 123
+  - Chapter 17 — Meaning After Order .... 133
 
 ---
 
-# Volume I — Attention and Language
+# Part I — Attention and Language
 
 We begin with attention because every later distinction depends on it. Before a name can help, there must be something we have learned to see. In these chapters we look, arrange, compare, and only then ask language to carry what has become visible.
 
@@ -655,7 +655,7 @@ This bridge book protects the book from two mistakes: refusing formal language e
 
 ---
 
-# Volume II — Action and Relation
+# Part II — Action and Relation
 
 Order does not stay still. A rule acts on it; one action follows another; some changes can be undone and some cannot. Once movement matters, the relations among things begin to tell us as much as the things themselves.
 
@@ -1250,7 +1250,7 @@ What kind of space allows these relations to make sense? For now, Chapter 6 leav
 
 ---
 
-# Volume III — Space and Change
+# Part III — Space and Change
 
 A relation can become a path, and a path gives movement a setting. Now nearness, distance, rate, accumulation, and return can be examined as parts of one problem: how do we describe change without losing the structure through which it moves?
 
@@ -1827,7 +1827,7 @@ How can the same thing be seen in more than one way? For now, the reader can car
 
 ---
 
-# Volume IV — Representation and Structure
+# Part IV — Representation and Structure
 
 The same event can be shown in words, tables, graphs, diagrams, or equations. Each view reveals something and conceals something. That makes a new question unavoidable: what belongs to the view, and what survives when the view changes?
 
@@ -2565,7 +2565,7 @@ A limit is the destination revealed by controlled approach.
 
 ---
 
-# Volume V — Reasoning and Meaning
+# Part V — Reasoning and Meaning
 
 Approximation and limits force us to say exactly what our claims support. Proof continues that discipline; models carry it back into situations larger than the page. We can now return to meaning, not as a substitute for order, but as something order has made easier to recognize.
 

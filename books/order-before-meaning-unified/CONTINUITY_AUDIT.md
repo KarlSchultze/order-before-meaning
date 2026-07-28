@@ -1,6 +1,6 @@
 # Continuity Audit
 
-- [x] Five volumes and seventeen consecutively numbered chapters
+- [x] Five parts and seventeen consecutively numbered chapters
 - [x] Decimal book numbers removed from reader-facing hierarchy
 - [x] Former chapter headings converted to sections
 - [x] Repeated prefaces and feedback closings removed
